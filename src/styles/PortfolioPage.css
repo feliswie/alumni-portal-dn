@@ -1,0 +1,98 @@
+#ui-designs, #graphic-designs{
+    margin: 5rem 10rem;
+}
+
+#uis-title{
+    font-size: 80px;
+    font-weight: bold;
+    background-color: #2E6D30;
+    color: white;
+    text-align: left;
+    padding: 0;
+    width: 360px;
+}
+
+#graphics-title{
+    font-size: 80px;
+    font-weight: bold;
+    background-color: #2E6D30;
+    color: white;
+    text-align: left;
+    padding: 0;
+    width: 425px;
+}
+
+#ms-title-cont{
+    margin-left: 990px;
+}
+
+#cache-title-cont{
+    margin-left: 1135px;
+}
+
+#so-title-cont{
+    margin-left: 1090px;
+}
+
+#fc-title-cont{
+    margin-left: 1070px;
+}
+
+#vw-title-cont{
+    margin-left: 1035px;
+}
+
+.ui-title, .g-title{
+    font-size: 50px;
+    font-weight: bold;
+    background-color: white;
+    color: #2E6D30;
+    text-align: right;
+}
+
+.ui-title:hover{
+    background-color: black;
+    color: white;
+    transition-duration: 0.2s;
+}
+
+.ui-title:active{
+    background-color: #84c986;
+    color: white;
+}
+
+.ms-phone-img, 
+.ms-desktop-img, 
+.ms-description-img, 
+.cache-desktop-img, 
+.cache-description-img{
+    width:auto;
+    height:600px;
+}
+
+.so-si1-img, 
+.so-si2-img, 
+.so-dp-img{
+    width:auto;
+    height:500px;
+}
+
+.so-description-img{
+    width:1500px;
+    height:auto;
+}
+
+.fc-imgs, .fc-description-img{
+    width:1500px;
+    height:auto;
+}
+
+.vw-gb1-img, 
+.vw-gb2-img, 
+.vw-description-img,
+.vw-ig1-img, 
+.vw-ig2-img{
+    width:1500px;
+    height:auto;
+}
+

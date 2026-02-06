@@ -1,0 +1,197 @@
+#profile-pic{
+    width: 400px;
+    height: auto;
+    border-radius: 20px;
+}
+
+.first-constainer{
+    display: flex !important;
+    gap: 20px !important;
+    align-items: center;
+    margin: 0 28rem;
+    justify-content: center;
+}
+
+.first-text-container{
+    margin-top: 15rem;
+    margin-left: 10px;
+}
+
+#am-title {
+    font-size: 30px;
+    font-weight: bold;
+    color: white;
+    text-align: left;
+    margin: 5px 5px 10px 5px;
+}
+
+#am-name {
+    font-size: 80px;
+    font-weight: bold;
+    background-color: #70258D;
+    color: white;
+    margin: 0;
+    text-align: left !important;
+}
+
+
+.second-container{
+    margin: 12rem 0 10rem 0;
+    display: flex;
+    justify-content: center;
+}
+
+.sc-first-pic{
+    height: auto;
+    position: absolute;
+}
+
+#friends-pic{
+    width: 600px;
+    height: auto;
+    border-radius: 20px;
+    border: 1px solid white;
+}
+
+.sc-second-pic{
+    z-index: 2;
+    position: absolute;
+    margin: 15rem 0 0 30rem;
+}
+
+#fixing-pic{
+    width: 400px;
+    height: auto;
+    border-radius: 20px;
+    border: 1px solid white;
+}
+
+.second-text-container{
+    z-index: 3;
+    position: absolute;
+    color:white;
+    text-align: right;
+    font-size: 25px;
+    width: 48rem;
+    padding: 26rem 23rem 0 0;
+    line-height: 2.5rem;
+}
+
+.third-container{
+    margin: 54rem 0 0 0;
+}
+
+#ff-pic, #ms-pic, #lf-pic{
+    width: 500px;
+    height:auto;
+    border-radius: 20px;
+    border: 1px solid white;
+    margin: 0 3rem;
+}
+
+.third-text{
+    color:white;
+    font-size: 25px;
+    margin: 2rem 15rem;
+    line-height: 2.5rem;
+}
+
+.fourth-container{
+    margin: 10rem 0 0 0;
+}
+
+#be-pic, #ov-pic, #ce-pic{
+    width: 650px;
+    height:auto;
+    border-radius: 20px;
+    border: 1px solid white;
+    margin: 1rem 0;
+}
+
+.fourth-pics{
+    position: absolute;
+    z-index: 2;
+    justify-content: center;
+    margin-left: 20rem;
+}
+
+.fourth-text{
+    color:white;
+    font-size: 25px;
+    margin: 31rem 15rem 2rem 65rem;
+    text-align: left;
+    position: absolute;
+    z-index: 3;
+    line-height: 2.5rem;
+}
+
+.fifth-container{
+    margin: 98rem 0 0 0;
+    color: white;   
+}
+
+#am-contact-title{
+    font-size: 50px;
+}
+
+p {
+    font-size: 25px;
+}
+
+p a {
+    font-size: 25px;
+    margin-left: 1rem;
+}
+
+#email{
+    background-color: #357369;
+}
+
+#email:hover{
+    background-color: white;
+    color: #357369;
+}
+
+#linkedin{
+    background-color: #B1741F;
+}
+
+#linkedin:hover{
+    background-color: white;
+    color: #B1741F;
+}
+
+#linkedin:active{
+    background-color: #f3c483;
+}
+
+#github{
+    background-color: #733535;
+}
+
+#github:hover{
+    background-color: white;
+    color: #733535;
+}
+
+#github:active{
+    background-color: #ec7e7e;
+}
+
+#cv-container{
+    margin-top: 5rem;
+}
+
+#cv {
+    font-style: italic;
+    font-size: 25px;
+    background-color: #70258D;
+}
+
+#cv:hover{
+    background-color:white;
+    color: #70258D;
+}
+#cv:active{
+    background-color: #bd70db;
+}

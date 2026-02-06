@@ -1,0 +1,34 @@
+.top-nav{
+    padding: 25px 0 10px 0;
+    border-bottom: 3px solid #70258D;
+    margin: 0 0 3rem 0;
+}
+
+.top-nav .inactive{
+    margin: 0 2rem;
+    padding: 0.6rem 2rem;
+    font-size: 20px;
+    font-weight: bold;
+    color: white;
+    border-radius: 15px 15px 0 0;
+}
+
+.top-nav .inactive:hover{
+    background-color: white;
+    color: #70258D;
+    transition: 0.3s;
+}
+
+.top-nav .inactive:active{
+    background-color: #bd70db;
+}
+
+.top-nav .active{
+    margin: 0 2rem;
+    padding: 0.6rem 2rem;
+    font-size: 20px;
+    font-weight: bold;
+    background-color: #70258D;
+    color: white;
+    border-radius: 15px 15px 0 0;
+}
